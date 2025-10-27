@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>AI Resume Builder</h1>
+
+    <form id="resume-form" onsubmit="event.preventDefault(); generateResume();">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" required><br>
+
+        <label for="skills">Skills:</label><br>
+        <input type="text" id="skills" required><br>
+
+        <label for="experience">Experience:</label><br>
+        <textarea id="experience" rows="4" required></textarea><br>
+
+        <button type="submit">Generate Resume</button>
+    </form>
+
+    <h2>Polished Resume:</h2>
+    <pre id="resume-output"></pre>
+
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
